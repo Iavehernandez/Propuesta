@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construyamos algo Lindo</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script src="./index.js" defer></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="principal-container">
+        <h1 id="titulo">Sigamos construyando lo lindo que tenemos Marsi ❤️</h1>
+        <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDZ4MjZmM3dwaWxzb2ltdmUwMTIweW5hMzlueTB3cDVobTN3M3U0bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fVyNy7A3DK2WQS68fM/giphy.gif" class="gif" id="gif"/>
+
+        <div id="playerContainer" class="hidden reproductor-layout">
+
+            <!-- 🎵 PLAYER -->
+            <div class="player">
+        
+                <img id="cover" src="./assets/congratulations.jpeg" alt="cover">
+                <h2>Congratulations (feat. Bilal)</h2>
+                <h3>Mac miller</h3>
+    
+                <audio id="audio">
+                    <source src="./assets/Mac Miller - Congratulations (feat. Bilal).mp3" type="audio/mpeg">
+                </audio>
+        
+                <div class="controls">
+                    <ion-icon name="play-back" id="prev"></ion-icon>
+                    <ion-icon name="play" id="play"></ion-icon>
+                    <ion-icon name="play-forward" id="next"></ion-icon>
+                </div>
+        
+                <input type="range" id="progress" value="0">
+        
+                <div class="time">
+                    <span id="current">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+        
+            </div>
+        
+            <!-- 📝 LETRA -->
+            <div id="letra" class="letra"></div>
+        
+        </div>
+        <div class="botones">
+            <div class="contenedor-si">
+                <button class="si"> Si ! 😍 </button>
+            </div>
+            
+            <button class="no"> No 😔 </button>
+        </div>
+    </div>
+
+
+    
+
+ 
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+  
+  
+</html> 
