@@ -105,7 +105,8 @@ botonSi.addEventListener("click", () => {
     gif.style.display = "none"; // ❌ quita gif
     player.classList.remove("hidden"); // ✅ muestra player
 
-    audio.play(); // 🎵 empieza
+    audio.currentTime = 46; // 🔥 empieza en segundo 47
+    audio.play();
 });
 
 const iconPlay = document.getElementById("iconPlay");
